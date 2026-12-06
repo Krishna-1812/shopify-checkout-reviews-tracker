@@ -627,7 +627,8 @@
   "tag_source": "llm",
   "tag_model": "gemini:gemini-3.5-flash-lite",
   "tag_reason": "Compares favourably to other apps.",
-  "tag_version": "llm-v1"
+  "tag_version": "llm-v1",
+  "removed_on": "2026-12-06"
  },
  {
   "id": "1475513",
@@ -1783,7 +1784,8 @@
   "tag_source": "stars",
   "tag_model": "no-text-v1",
   "tag_version": "no-text-v1",
-  "tag_reason": "no text; from stars"
+  "tag_reason": "no text; from stars",
+  "removed_on": "2026-12-06"
  },
  {
   "id": "1568706",
@@ -4761,7 +4763,7 @@
   "has_reply": false,
   "content_hash": "c738848dc2528c60",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-06",
   "sentiment": "negative",
   "theme": "setup",
   "tag_source": "llm",

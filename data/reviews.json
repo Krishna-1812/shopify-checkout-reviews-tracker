@@ -5232,7 +5232,8 @@
   "tag_source": "llm",
   "tag_model": "gemini:gemini-3.5-flash-lite",
   "tag_reason": "Faster checkout, reduced cart abandonment, and improved conversions.",
-  "tag_version": "llm-v1"
+  "tag_version": "llm-v1",
+  "removed_on": "2026-12-08"
  },
  {
   "id": "1759210",

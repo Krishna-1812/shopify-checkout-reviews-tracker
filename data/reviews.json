@@ -726,14 +726,13 @@
   "has_reply": false,
   "content_hash": "0aeedf90538a4548",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "sentiment": "positive",
   "theme": "support",
   "tag_source": "llm",
   "tag_model": "gemini:gemini-3.5-flash-lite",
   "tag_reason": "Describes the app as very supportive and excellent.",
-  "tag_version": "llm-v1",
-  "removed_on": "2026-12-12"
+  "tag_version": "llm-v1"
  },
  {
   "id": "1488078",

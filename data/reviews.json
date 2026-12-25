@@ -2395,7 +2395,8 @@
   "tag_source": "stars",
   "tag_model": "no-text-v1",
   "tag_version": "no-text-v1",
-  "tag_reason": "no text; from stars"
+  "tag_reason": "no text; from stars",
+  "removed_on": "2026-12-25"
  },
  {
   "id": "1632139",

@@ -6307,7 +6307,8 @@
   "tag_source": "llm",
   "tag_model": "gemini:gemini-3.5-flash-lite",
   "tag_reason": "Thanking Shubham for help via Google Meet.",
-  "tag_version": "llm-v1"
+  "tag_version": "llm-v1",
+  "removed_on": "2026-12-26"
  },
  {
   "id": "1806379",
@@ -8705,7 +8706,8 @@
   "tag_source": "stars",
   "tag_model": "no-text-v1",
   "tag_version": "no-text-v1",
-  "tag_reason": "no text; from stars"
+  "tag_reason": "no text; from stars",
+  "removed_on": "2026-12-26"
  },
  {
   "id": "2141779",
